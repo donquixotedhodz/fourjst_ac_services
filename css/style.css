@@ -127,6 +127,14 @@ body {
     background-color: var(--card-2);
 }
 
+.in-progress-orders {
+    background-color: #FFC107; /* Yellow for in progress */
+}
+
+.pending-orders {
+    background-color: #DC3545; /* Red for pending */
+}
+
 .unique-customers {
     background-color: #9C27B0; /* Purple for customers */
 }

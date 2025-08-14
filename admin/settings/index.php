@@ -60,7 +60,7 @@ require_once 'includes/header.php';
             </nav>
 
             <div class="container-fluid">
-                <h2 class="mb-4">Admin Settings</h2>
+                <h2 class="mb-4">Account Settings</h2>
 
                 <!-- Alert Messages -->
                 <?php if (isset($_SESSION['success_message'])): ?>
@@ -202,9 +202,10 @@ require_once 'includes/header.php';
         </div>
     </div>
 
-    <!-- Bootstrap JS -->
+   <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <!-- Custom JS -->
+    <script src="../../js/dashboard.js"></script>
     <script>
         // Password toggle functionality
         document.getElementById('togglePassword').addEventListener('click', function() {

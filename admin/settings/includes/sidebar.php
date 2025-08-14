@@ -73,7 +73,7 @@ $current_page = basename($_SERVER['PHP_SELF']);
                 <li>
                     <a href="../settings/index.php" class="<?= $current_page === 'settings/index.php' ? 'active' : '' ?>">
                         <i class="fas fa-user-shield"></i>
-                        Admin Settings
+                        Account Settings
                     </a>
                 </li>
                 <li>
